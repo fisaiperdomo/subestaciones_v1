@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=1.4
+alembic
+psycopg2-binary
+python-multipart
+pydantic
+boto3
+python-dotenv
+passlib[bcrypt]
+pyjwt
+aiofiles
